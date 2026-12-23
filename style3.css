@@ -1,0 +1,44 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    margin: 20px;
+    border: 2px solid navy;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px gray;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background-color: lightyellow;
+}
+
+h2 {
+    color: navy;
+}
+
+@media (max-width: 500px) {
+    .card {
+        width: 80%;
+    }
+}
